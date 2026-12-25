@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Personal GPS Attendance V2</string>
+    <string name="app_subtitle">Offline First-Entry / Last-Exit Tracker</string>
+    <string name="app_package_display">com.personal.attendance.v2</string>
+    <string name="nav_open">Open navigation menu</string>
+    <string name="nav_close">Close navigation menu</string>
+
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">Attendance History</string>
+    <string name="nav_reports">Monthly Reports</string>
+    <string name="nav_office">Office Location</string>
+    <string name="nav_shifts">Shift Settings</string>
+    <string name="nav_backup">Backup and Restore</string>
+    <string name="nav_settings">Application Settings</string>
+
+    <string name="status_checked_in">Checked In</string>
+    <string name="status_pending_exit">Attendance Active (Awaiting Final Exit)</string>
+    <string name="status_checked_out">Checked Out</string>
+    <string name="status_not_started">Not Started Today</string>
+    <string name="status_gps_disabled">GPS Attendance Disabled</string>
+
+    <string name="channel_events_name">Attendance Events</string>
+    <string name="channel_events_desc">Notifications for GPS check-in, temporary exit, and final check-out events.</string>
+    <string name="channel_alerts_name">GPS &amp; Permission Alerts</string>
+    <string name="channel_alerts_desc">Warnings when location permissions or geofence tracking require attention.</string>
+
+    <string name="v1_independence_note">Runs independently of Personal GPS Attendance V1 using separate storage and package ID.</string>
+</resources>

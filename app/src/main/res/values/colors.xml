@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#F4F8FF</color>
+
+    <!-- Brand palette: professional blue, white, green, red -->
+    <color name="brand_primary">#1565C0</color>
+    <color name="brand_primary_dark">#0D47A1</color>
+    <color name="brand_primary_light">#E3F2FD</color>
+    <color name="brand_accent">#1E88E5</color>
+
+    <!-- Status indicators -->
+    <color name="status_checked_in">#2E7D32</color>
+    <color name="status_checked_in_bg">#E8F5E9</color>
+    <color name="status_pending_exit">#EF6C00</color>
+    <color name="status_pending_exit_bg">#FFF3E0</color>
+    <color name="status_checked_out">#C62828</color>
+    <color name="status_checked_out_bg">#FFEBEE</color>
+    <color name="status_disabled">#616161</color>
+    <color name="status_disabled_bg">#EEEEEE</color>
+    <color name="status_warning_bg">#FFF8E1</color>
+    <color name="status_warning_stroke">#FFB300</color>
+    <color name="status_warning_text">#795548</color>
+    <color name="status_manual_badge">#1565C0</color>
+    <color name="status_manual_badge_bg">#E3F2FD</color>
+    <color name="status_missing_bg">#F3E5F5</color>
+    <color name="status_missing_text">#6A1B9A</color>
+
+    <!-- Surfaces & text (Light) -->
+    <color name="surface_bg">#F5F7FB</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_header">#1565C0</color>
+    <color name="surface_subtle">#EEF3FA</color>
+    <color name="divider_color">#DDE4EE</color>
+    <color name="text_primary">#142133</color>
+    <color name="text_secondary">#526277</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="calendar_empty_bg">#F1F4F9</color>
+</resources>
