@@ -113,7 +113,7 @@ class MainActivity : AppCompatActivity() {
 
     fun navigateTo(itemId: Int) {
         currentNavId = itemId
-        val (fragment, title): Pair<Fragment, String> = when (itemId) {
+        val (fragment, title) = when (itemId) {
             R.id.nav_history -> HistoryFragment() to getString(R.string.nav_history)
             R.id.nav_reports -> MonthlyReportFragment() to getString(R.string.nav_reports)
             R.id.nav_office -> OfficeLocationFragment() to getString(R.string.nav_office)
